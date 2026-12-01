@@ -29,6 +29,7 @@ README_MODES = {
     "bramble": "dark",
     "carbon": "dark",
     "graphite": "dark",
+    "harbor": "dark",
     "meridian": "dark",
     "northline": "dark",
     "strata": "dark",

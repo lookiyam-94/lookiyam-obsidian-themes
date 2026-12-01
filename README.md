@@ -35,13 +35,14 @@ The status bar shows the theme name while one is selected.
 
 ## Themes
 
-Eight dark themes.
+Nine dark themes.
 
 | Theme | Accent | Background | Motif |
 | --- | --- | --- | --- |
 | Bramble | `#c791a9` berry | `#140d12` | Thorned cane with one blackberry |
-| Carbon | `#ff7b54` ember | `#121212` | Hexagons with one glowing atom |
+| Carbon | `#ff861a` vivid orange | `#151719` | Steel hexagons with one hot point |
 | Graphite | `#8fbfff` blue | `#191919` | Open "G" ring, honeycomb, night landscapes |
+| Harbor | `#d9bd83` pale gold | `#131f33` | Open breakwaters and one harbor light |
 | Meridian | `#7cc8ff` sky blue | `#101216` | Triangles with a light at the apex |
 | Northline | `#6ee7b7` mint | `#0c1013` | Vertical lines of light, aurora |
 | Strata | `#e6b072` amber | `#14120f` | Stacked horizontal layers |
@@ -75,7 +76,7 @@ A folder is included when it contains `colors.toml`. To add a theme, put `palett
 
 This version:
 
-- Bundles the eight Lookiyam themes above.
+- Bundles the nine Lookiyam themes above.
 - Adds a settings tab with those themes and **None / off**.
 - Applies the choice immediately and stores it.
 - Sets Obsidian's dark mode from the palette.
